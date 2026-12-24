@@ -92,3 +92,10 @@ python scraper.py
 *Small tools. Clear purpose. Useful data.*
 
 </div>
+
+
+---
+
+## License
+
+No open-source license is currently provided in this repository. Please contact the author before reusing, modifying, or redistributing the project.

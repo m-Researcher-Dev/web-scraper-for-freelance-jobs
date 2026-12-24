@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/freelance-scraper-banner.svg" alt="web-scraper-for-freelance-jobs project banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # 🕸️ Freelance Web-Design Project Scraper
 
 **Collect web-design project listings from Ponisha and Karlancer into a local JSON file.**
